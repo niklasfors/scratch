@@ -2,7 +2,7 @@ Som en del av Region Skånes STEM-satsning har ett nytt undervisningsmaterial ut
 
 Materialet har tagits fram genom ett samarbete mellan forskare vid Lunds universitet och pedagoger vid Vattenhallen Science Center. Arbetet sker inom ramen för initiativet STEM-UP, i samverkan med utvalda kommuner, skolor och verksamma lärare för att säkerställa att innehållet är anpassat efter skolans styrdokument och undervisningsmiljö.
 
-### Pedagogiskt innehåll och syfte
+## Pedagogiskt innehåll och syfte
 Materialet är uppbyggt kring följande delar:
 - Programmeringens grunder (SARA): Introduktion till begreppen Sekvens, Alternativ, Repetition och Abstraktion.
 - Matematiska kopplingar: Praktiska uppdrag som berör koordinatsystem, geometriska figurer, slumptal samt mätning och beräkning.
@@ -10,6 +10,7 @@ Materialet är uppbyggt kring följande delar:
 
 Materialet består av 5 moduler där programmering och matematik knyts ihop steg för steg för eleverna. Modulerna kan också användas var för sig. 
 
+## Moduler
 - **Modul 1: Unpluggad.** En introduktion och fördjupning av SARA-begreppet genom "Unplugged"-programmering.  [Ladda ner modul 1](https://niklasfors.github.io/scratch/files/module1.pdf) (pdf)
 - **Modul 2: Robotar.** Styr en robot genom en enkel bana. [Ladda ner modul 2](https://niklasfors.github.io/scratch/files/module2.pdf) (pdf)
 - **Modul 3: Scratch Introduktion.** Introduktion till Scratch och att rita enkla geometriska figurer med hjälp av programmering. [Ladda ner modul 3](https://niklasfors.github.io/scratch/files/module3.pdf) (pdf)
