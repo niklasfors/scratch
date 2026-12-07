@@ -2,6 +2,14 @@
 ---
 @import "minima";
 
+.site-header {
+	background: #2a7ae2;
+	border-top-color: #1d5bb0;
+}
+.site-header .site-title, .site-header .site-title:visited {
+	color: #fff;
+}
+
 #moduler + ul {
 	margin-left: 0; list-style: none;
 }
