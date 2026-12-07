@@ -2,5 +2,13 @@
 ---
 @import "minima";
 
-#moduler + ul { margin-left: 0; list-style: none; }
-#moduler + ul li { border: 1px solid #ddd; border-radius: 8px; padding: 12px 16px; margin-bottom: 12px; }
+#moduler + ul {
+	margin-left: 0; list-style: none;
+}
+#moduler + ul li {
+	background: #f5f8fc;
+	border: 1px solid #ddd;
+	border-radius: 8px;
+	padding: 12px 16px;
+	margin-bottom: 12px;
+}
