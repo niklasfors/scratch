@@ -11,7 +11,7 @@ Materialet är uppbyggt kring följande delar:
 Materialet består av 5 moduler där programmering och matematik knyts ihop steg för steg för eleverna. Modulerna kan också användas var för sig. 
 
 ## Moduler
-- **Modul 1: Unpluggad.** En introduktion och fördjupning av SARA-begreppet genom "Unplugged"-programmering.  [Ladda ner modul 1](https://niklasfors.github.io/scratch/files/module1.pdf) (pdf)
+- **Modul 1: Unpluggad.** En introduktion och fördjupning av SARA-begreppet genom "Unplugged"-programmering.  [Ladda ner modul 1](https://niklasfors.github.io/scratch/files/module1.pdf) (pdf). Kodningskort: [avlånga](https://niklasfors.github.io/scratch/files/Kodningskort_avlånga_a4_print.pdf), [kvadratiska](https://niklasfors.github.io/scratch/files/Kodningskort_kvadrat_a4_print.pdf). [SARA-presentation](https://niklasfors.github.io/scratch/files/SARA.pptx) (pptx).
 - **Modul 2: Robotar.** Styr en robot genom en enkel bana. [Ladda ner modul 2](https://niklasfors.github.io/scratch/files/module2.pdf) (pdf)
 - **Modul 3: Scratch, Introduktion.** Introduktion till Scratch och att rita enkla geometriska figurer med hjälp av programmering, med instruktioner i sekvens. [Ladda ner modul 3](https://niklasfors.github.io/scratch/files/module3.pdf) (pdf)
 - **Modul 4: Scratch, Repetition.** Vi fördjupar kunskapen i Scratch genom att lära sig repetitionsbegreppet i programmering och rita månghörningar. [Ladda ner modul 4](https://niklasfors.github.io/scratch/files/module4.pdf) (pdf)
