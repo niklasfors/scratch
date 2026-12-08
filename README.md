@@ -6,7 +6,7 @@ Materialet har tagits fram genom ett samarbete mellan forskare vid Lunds univers
 Materialet är uppbyggt kring följande delar:
 - Programmeringens grunder (SARA): Introduktion till begreppen Sekvens, Alternativ, Repetition och Abstraktion.
 - Matematiska kopplingar: Praktiska uppdrag som berör koordinatsystem, geometriska figurer, slumptal samt mätning och beräkning.
-- Problembaserat arbetssätt: Fokus på samarbete och problemlösning för att stärka elevernas entreprenöriella förmågor.
+- Problembaserat arbetssätt: Fokus på samarbete och problemlösning.
 
 Materialet består av 5 moduler där programmering och matematik knyts ihop steg för steg för eleverna. Modulerna kan också användas var för sig. 
 
