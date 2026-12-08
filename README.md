@@ -10,6 +10,8 @@ Materialet är uppbyggt kring följande delar:
 
 Materialet består av 5 moduler där programmering och matematik knyts ihop steg för steg för eleverna. Modulerna kan också användas var för sig. 
 
+Materialet har inspirerats av Björn Regnells arbete med att lära barn att programmera, till exempel med begreppet SARA och [uppdragshäftet i Kojo](https://www.vattenhallen.lu.se/skola/programmera/programmera-med-kojo/).
+
 ## Moduler
 - **Modul 1: Unpluggad.** En introduktion och fördjupning av SARA-begreppet genom "Unplugged"-programmering.  [Ladda ner modul 1](https://niklasfors.github.io/scratch/files/module1.pdf) (pdf). Kodningskort: [avlånga](https://niklasfors.github.io/scratch/files/Kodningskort_avlånga_a4_print.pdf), [kvadratiska](https://niklasfors.github.io/scratch/files/Kodningskort_kvadrat_a4_print.pdf). [SARA-presentation](https://niklasfors.github.io/scratch/files/SARA.pptx) (pptx).
 - **Modul 2: Robotar.** Styr en robot genom en enkel bana. [Ladda ner modul 2](https://niklasfors.github.io/scratch/files/module2.pdf) (pdf)
